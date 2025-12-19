@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+    /*1*/
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f5f6fa;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 40px;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Logo */
+.logo {
+  width: 60px;
+  background-color: #000;
+}
+
+/* Navigation Links */
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  position: relative;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #ff3d3d;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Search Form */
+.search-box {
+  display: flex;
+  border: 2px solid #ddd;
+  border-radius: 30px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.search-box:focus-within {
+  border-color: #ff3d3d;
+  box-shadow: 0 0 8px rgba(255,61,61,0.4);
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  padding: 10px 15px;
+  width: 200px;
+}
+
+.search-box button {
+  background: none;
+  border: none;
+  padding: 0 15px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Register Button */
+.btn-register {
+  background: linear-gradient(135deg, #ff3d3d, #ff6a6a);
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(255,61,61,0.4);
+}
+
+.btn-register:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255,61,61,0.6);
+}
+
+/*2*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  background: url(background.jpeg)
+              center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 40px;
+  color: #fff;
+}
+
+/* Dark overlay */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+}
+
+/* Content */
+.hero-content {
+  position: relative;
+  max-width: 600px;
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.hero h2 {
+  font-size: 32px;
+  margin: 10px 0 20px;
+  font-weight: 300;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 12px 25px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.primary {
+  background: #ff3d3d;
+  color: #fff;
+}
+
+.primary:hover {
+  background: #ff1f1f;
+}
+
+.outline {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+}
+
+.outline:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* Text */
+.hero-text {
+  margin: 20px 0;
+  font-size: 15px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* Ratings */
+.ratings {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.avatars {
+  display: flex;
+  align-items: center;
+}
+
+.avatars img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  margin-left: -10px;
+}
+
+.plus {
+  width: 40px;
+  height: 40px;
+  background: #ff3d3d;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: -10px;
+  font-weight: bold;
+}
+
+.rating-text span {
+  display: block;
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero h2 {
+    font-size: 24px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: fit-content;
+  }
+}
+/*3*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f5f6f8;
+}
+
+/* Section */
+.why-choose {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.why-choose h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+/* Card Layout */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+.card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.card h3 {
+  margin-top: 15px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .why-choose {
+    padding: 40px 20px;
+  }
+
+  .card img {
+    height: 220px;
+  }
+}
+/*4*/
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+.container{
+  display: flex;
+  flex-wrap:wrap;
+  width: 100%;
+  height:60vh;
+}
+.image-section{
+  flex: 1;
+  min-width: 300px;
+  background-color:#000;
+}
+.image-section img{
+   width:100%;
+   height:60vh;
+   object-fit: cover;
+}
+.content-section{
+  flex:1;
+  min-width:300px;
+  background-color:#f9f9f9;
+  display:flex;
+  align-items:center;
+  justify-content: center;
+  padding:20px;
+}
+.content-box h1{
+  font-size:2rem;
+  margin-bottom:20px;
+  color:#555;
+}
+.content-box p{
+  font-size:1rem;
+  line-height:1.6;
+  color:#555;
+}
+@media (max-width: 768px){
+  .container{
+    flex-direction: column;
+  }
+  .image-section, .content-section{
+    flex: none;
+    width: 100%;
+  }
+  }
+/*5*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+}
+
+.programs {
+  padding: 50px;
+  text-align: center;
+}
+
+.programs h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.program-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  position: relative;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+.heart {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: red;
+  color: #fff;
+  padding: 6px 8px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.card h4 {
+  font-size: 16px;
+}
+
+.card small {
+  color: #888;
+}
+
+.desc {
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.trainer,
+.price {
+  font-size: 14px;
+  color: #e74c3c;
+  margin: 5px 0;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #333;
+}
+/*6*/
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#f6f7fb;
+}
+
+.pricing{
+  padding:60px 40px;
+  text-align:center;
+}
+
+.pricing h2{
+  font-size:32px;
+  margin-bottom:50px;
+}
+
+.pricing-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:40px;
+  align-items:flex-start;
+}
+
+.plan{
+  background:#fff;
+  padding:30px 25px;
+  border-radius:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.12);
+  transition:0.3s;
+}
+
+.plan:hover{
+  transform:translateY(-10px);
+}
+
+.featured{
+  transform:scale(1.05);
+}
+
+.plan h3{
+  font-size:20px;
+  margin-bottom:10px;
+}
+
+.price{
+  font-size:28px;
+  font-weight:bold;
+  margin-bottom:10px;
+}
+
+.price span{
+  font-size:14px;
+  color:#555;
+}
+
+.blue{color:#3498db;}
+.red{color:#e74c3c;}
+
+.trial{
+  display:inline-block;
+  padding:8px 15px;
+  border-radius:6px;
+  font-size:13px;
+  margin-bottom:20px;
+  color:#fff;
+}
+
+.trial.blue{background:#3498db;}
+.trial.red{background:#e74c3c;}
+.trial.dark{background:#000;}
+
+.plan ul{
+  list-style:none;
+  text-align:left;
+  margin:25px 0;
+}
+
+.plan ul li{
+  margin-bottom:12px;
+  font-size:14px;
+  position:relative;
+  padding-left:25px;
+}
+
+.plan ul li.yes::before{
+  content:"✔";
+  color:#2ecc71;
+  position:absolute;
+  left:0;
+}
+
+.plan ul li.no::before{
+  content:"✖";
+  color:#e74c3c;
+  position:absolute;
+  left:0;
+}
+
+.btn{
+  width:100%;
+  padding:12px;
+  background:#ff3b30;
+  color:#fff;
+  border:none;
+  border-radius:25px;
+  cursor:pointer;
+  margin-bottom:10px;
+}
+
+.btn:hover{
+  background:#e33228;
+}
+
+.plan a{
+  display:block;
+  font-size:13px;
+  color:#555;
+  text-decoration:none;
+}
+/*7*/
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#f5f6fa;
+}
+
+.trainers{
+  padding:60px 40px;
+  text-align:center;
+}
+
+.trainers h2{
+  font-size:32px;
+  margin-bottom:50px;
+}
+
+.trainer-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:40px;
+}
+
+.trainer-card{
+  text-align:center;
+}
+
+.trainer-card img{
+  width:100%;
+  height:380px;
+  object-fit:cover;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+  transition:0.3s;
+}
+
+.trainer-card img:hover{
+  transform:translateY(-10px);
+}
+
+.trainer-card h3{
+  color:#e74c3c;
+  margin:15px 0 8px;
+}
+
+.trainer-card p{
+  font-size:14px;
+  color:#555;
+  margin-bottom:5px;
+}
+
+.specialty{
+  color:#e74c3c;
+  font-weight:bold;
+}
+/*8*/
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#f6f7fb;
+}
+
+.faq{
+  padding:60px 20px;
+}
+
+.faq h2{
+  text-align:center;
+  font-size:32px;
+  margin-bottom:40px;
+}
+
+.faq-box{
+  max-width:900px;
+  margin:auto;
+  background:#fff;
+  border-radius:10px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+  overflow:hidden;
+}
+
+details{
+  border-bottom:1px solid #eee;
+  padding:25px;
+}
+
+details:last-child{
+  border-bottom:none;
+}
+
+summary{
+  list-style:none;
+  cursor:pointer;
+  font-size:18px;
+  font-weight:bold;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+summary::-webkit-details-marker{
+  display:none;
+}
+
+summary::after{
+  content:"⌄";
+  font-size:20px;
+  transition:0.3s;
+}
+
+details[open] summary::after{
+  transform:rotate(180deg);
+}
+
+details p{
+  margin-top:15px;
+  font-size:15px;
+  color:#555;
+  line-height:1.6;
+}
+/*9*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.footer {
+  background: #f5f5f5;
+  padding: 30px 40px;
+  border-top: 1px solid #ccc;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 30px;
+  align-items: start;
+}
+
+.footer-box h4 {
+  margin-bottom: 10px;
+}
+
+.footer-box ul {
+  list-style: none;
+}
+
+.footer-box ul li {
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #333;
+}
+
+.footer-box p {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.logo {
+  width: 120px;
+}
+
+.side-img {
+  width: 150px;
+  border-radius: 6px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+.footer-bottom a {
+  text-decoration: none;
+  color: #000;
+}
+
+.social {
+  margin-top: 10px;
+}
+
+.social a {
+  margin: 0 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+</style>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">
+        <img src="logo.jpeg" alt="logo" width="100px">
+</div>
+
+  <nav>
+    <a href="Home.html">Home</a>
+    <a href="Programs.html">Programs</a>
+    <a href="Tracking.html">Tracking</a>
+    <a href="Subscriptions.html">Subscriptions</a>
+    <a href="Blogs.html">Blogs</a>
+    <a href="Contact Us.html">Contact Us</a>
+  </nav>
+
+  <div class="actions">
+    <form class="search-box">
+      <input type="text" placeholder="Search programs">
+      <button type="submit">🔍</button>
+    </form>
+
+    <button class="btn-register">Register</button>
+  </div>
+</header>
+
+
+<section class="hero">
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h1>Transform Your Body</h1>
+    <h2>Lead Your Life</h2>
+
+    <div class="hero-buttons">
+      <button class="btn primary">Start Journey</button>
+      <button class="btn outline">Enquiry →</button>
+    </div>
+
+    <p class="hero-text">
+      A personalized fitness journey designed to help you build strength,
+      burn fat and boost confidence with expert trainers.
+    </p>
+
+    <div class="ratings">
+      <div class="avatars">
+        <img src="https://i.pravatar.cc/40?img=1">
+        <img src="https://i.pravatar.cc/40?img=2">
+        <img src="https://i.pravatar.cc/40?img=3">
+        <span class="plus">+</span>
+      </div>
+      <div class="rating-text">
+        <strong>4.9k Ratings+</strong>
+        <span>Trusted by 50k customers</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="why-choose">
+  <h2>Why Choose Us</h2>
+
+  <div class="card-container">
+
+    <div class="card">
+      <img src="Expert Trainers.jpeg" alt="Expert Trainer">
+      <h3>Expert Trainers</h3>
+    </div>
+
+    <div class="card">
+      <img src="Flexible Options.jpeg" alt="Flexible Options">
+      <h3>Flexible Options</h3>
+    </div>
+
+    <div class="card">
+      <img src="Cutting-Edge Tracking.jpeg" alt="Cutting-Edge">
+      <h3>Cutting-Edge Tracking</h3>
+    </div>
+
+    <div class="card">
+      <img src="Community Support.jpeg" alt="Community Support">
+      <h3>Community Support</h3>
+    </div>
+
+  </div>
+</section>
+
+<div class="container">
+<div class="image-section">
+  <img src="about.jpeg" alt="about" width="600px">
+</div>
+<div class="content-section">
+  <div class="content-box">
+    <h1>About us</h1>
+    <p>we’re passionate about helping you become the strongest version of yourself.
+        With certified trainers, science-backed programs and a community that motivates
+        you every step of the way, we make fitness simple, accessible and effective —
+        for everyone.</p>
+  </div>
+</div>
+</div>
+
+
+<section class="programs">
+  <h2>Popular Programs</h2>
+
+  <div class="program-grid">
+
+    <div class="card">
+      <span class="heart">❤</span>
+      <h4>Yoga for Beginners</h4>
+      <small>6 weeks</small>
+      <img src="yoga for biggners.jpeg" alt="yoga">
+      <p class="desc">Improve Flexibility</p>
+      <p class="trainer">Trainer : Thompson</p>
+      <p class="price">Rupees: 2500/Month</p>
+      <button>Start now</button>
+    </div>
+
+    <div class="card">
+      <span class="heart">❤</span>
+      <h4>HIIT & Cross Fit</h4>
+      <small>6 weeks</small>
+      <img src="hiit cross fit.jpeg" alt="hiit cross">
+      <p class="desc">Improve Flexibility</p>
+      <p class="trainer">Trainer : Thompson</p>
+      <p class="price">Rupees: 2500/Month</p>
+      <button>Start now</button>
+    </div>
+
+    <div class="card">
+      <span class="heart">❤</span>
+      <h4>Nutrition for Beginners</h4>
+      <small>6 weeks</small>
+      <img src="Nutrition for beginners.jpeg" alt="Nutrition">
+      <p class="desc">Improve Flexibility</p>
+      <p class="trainer">Trainer : Thompson</p>
+      <p class="price">Rupees: 2500/Month</p>
+      <button>Start now</button>
+    </div>
+
+    <div class="card">
+      <span class="heart">❤</span>
+      <h4>Cardio</h4>
+      <small>6 weeks</small>
+      <img src="Cardio.jpeg" alt="Cardio">
+      <p class="desc">Improve Flexibility</p>
+      <p class="trainer">Trainer : Thompson</p>
+      <p class="price">Rupees: 2500/Month</p>
+      <button>Start now</button>
+    </div>
+
+  </div>
+</section>
+
+<section class="pricing">
+  <h2>Subscription</h2>
+
+  <div class="pricing-grid">
+
+    <!-- Basic Plan -->
+    <div class="plan">
+      <h3>Basic Plan</h3>
+      <p class="price">$7<span>/Mon</span></p>
+      <span class="trial dark">No Free Trail</span>
+
+      <ul>
+        <li class="yes">Limited Access only</li>
+        <li class="no">Group challenges</li>
+        <li class="no">All Resources</li>
+        <li class="no">Nutrition tracking</li>
+        <li class="no">Trainer support</li>
+      </ul>
+
+      <button class="btn">Subscribe Now</button>
+      <a href="#">View detail</a>
+    </div>
+
+    <!-- Premium Plan -->
+    <div class="plan featured">
+      <h3>Premium Plan</h3>
+      <p class="price blue">$39<span>/Mon</span></p>
+      <span class="trial blue">14 Days Free Trail</span>
+
+      <ul>
+        <li class="yes">Access to advanced workouts</li>
+        <li class="yes">Group challenges</li>
+        <li class="yes">All Resources</li>
+        <li class="yes">Nutrition tracking</li>
+        <li class="yes">Trainer support</li>
+      </ul>
+
+      <button class="btn">Subscribe Now</button>
+      <a href="#">View detail</a>
+    </div>
+
+    <!-- Standard Plan -->
+    <div class="plan">
+      <h3>Standard Plan</h3>
+      <p class="price red">$19<span>/Mon</span></p>
+      <span class="trial red">7 Days Free Trail</span>
+
+      <ul>
+        <li class="yes">Access to advanced workouts</li>
+        <li class="yes">Group challenges</li>
+        <li class="no">All Resources</li>
+        <li class="no">Nutrition tracking</li>
+        <li class="no">Trainer support</li>
+      </ul>
+
+      <button class="btn">Subscribe Now</button>
+      <a href="#">View detail</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="trainers">
+  <h2>Our Trainers</h2>
+
+  <div class="trainer-grid">
+
+    <div class="trainer-card">
+      <img src="emma.jpg" alt="emma">
+      <h3>Emma Thompson</h3>
+      <p class="specialty">Specialty: Nutrition & Weight Loss</p>
+      <p>Certifications: ACE Certified Specialist</p>
+      <p>Experience: 7 years in nutrition + training</p>
+    </div>
+
+    <div class="trainer-card">
+      <img src="John Carter.jpg" alt="John">
+      <h3>John Carter</h3>
+      <p class="specialty">Specialty: Yoga & Mindfulness</p>
+      <p>Certifications: Yoga Alliance RYT-100</p>
+      <p>Experience: 6 years in holistic wellness</p>
+    </div>
+
+    <div class="trainer-card">
+      <img src="Sophia Mart.jpg" alt="Sophia">
+      <h3>Sophiya Mart</h3>
+      <p class="specialty">Specialty: Nutrition & Weight Loss</p>
+      <p>Certifications: ACE Certified Specialist</p>
+      <p>Experience: 7 years in nutrition + training</p>
+    </div>
+
+    <div class="trainer-card">
+      <img src="david thomson.jpg" alt="david">
+      <h3>David Thompson</h3>
+      <p class="specialty">Specialty: HIIT & Cross Fit</p>
+      <p>Certifications: Cross Fit Level 2 Coach</p>
+      <p>Experience: 10 years in functional fitness</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="faq">
+  <h2>Frequently Asked Questions (FAQ)</h2>
+
+  <div class="faq-box">
+
+    <details open>
+      <summary>
+        <span>1. Do I need to be fit before joining?</span>
+      </summary>
+      <p>
+        Not at all! Our programs are designed for all levels — from beginners
+        to advanced athletes. Trainers adjust workouts based on your ability.
+      </p>
+    </details>
+
+    <details>
+      <summary>
+        <span>2. What types of classes do you offer?</span>
+      </summary>
+      <p>
+        We offer a wide range: HIIT, Strength Training, Yoga, Pilates,
+        CrossFit, Spin, Zumba, Boxing, and more.
+      </p>
+    </details>
+
+    <details>
+      <summary>
+        <span>3. Can I try a class before committing?</span>
+      </summary>
+      <p>
+        Yes! We offer a free trial class so you can experience our workouts
+        before signing up.
+      </p>
+    </details>
+
+     <details>
+      <summary>
+        <span>4. What equipment do i need for online classess?</span>
+      </summary>
+      <p>
+       Most classes require just a mat and comfortable workout gear. Some strenght classes may recomcommend dumbells or resistance bands.
+      </p>
+    </details>
+
+  </div>
+</section>
+
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo -->
+    <div class="footer-box">
+      <img src="logo.jpeg" alt="Fitness Logo" class="logo">
+    </div>
+
+    <!-- About Us -->
+    <div class="footer-box">
+      <h4>About Us</h4>
+      <ul>
+        <li>Who We Are</li>
+        <li>Our Mission</li>
+        <li>How It Works</li>
+        <li>Success</li>
+        <li>Courses</li>
+      </ul>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-box">
+      <h4>Quick Links</h4>
+      <ul>
+        <li>Browse</li>
+        <li>Packages</li>
+        <li>Categories</li>
+        <li>Support</li>
+        <li>Blog</li>
+      </ul>
+    </div>
+
+    <!-- Features -->
+    <div class="footer-box">
+      <h4>Feature</h4>
+      <ul>
+        <li>HIIT</li>
+        <li>Strength Yoga</li>
+        <li>Cardio</li>
+        <li>Cycling</li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-box">
+      <h4>Contact & Social</h4>
+      <p>123 Saik Street, Chennai, TN</p>
+      <p>+91-7867980-688</p>
+      <p>Fitness@Fitnesscenter.com</p>
+    </div>
+
+    <!-- Image -->
+    <div class="footer-box">
+      <img src="tahmblus.jpeg" alt="Dumbbells" class="side-img">
+      <div class="social">
+      <span>Follow Us On :</span><br>
+      <a href="#">▶</a>
+      <a href="#">G</a>
+      <a href="#">f</a>
+      <a href="#">🐦</a>
+    </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    <p>© 2025 Fitness center. All rights reserved.</p>
+    <p>
+      <a href="#">Terms & Conditions</a> |
+      <a href="#">Privacy Policy</a>
+    </p>
+
+  </div>
+</footer>
+
+</body>
+</html>
